@@ -1,0 +1,3 @@
+The **Images** activity shows you the images that are associated with a barcode. You can swipe through them from left to right. The path to the image is shown at the bottom. Using the action bar icons, you can open the image in an external application and also delete them.
+
+<img src="images/germinate-scan-image-raspberry.png" alt="Main" width="540"/><img src="images/germinate-scan-image-barley.png" alt="Main" width="540"/>
