@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Main Interface]]
 - [[Menu Drawer]]
+- [[Datasets]]
 - [[Settings]]
 - [[Export format]]
 - [[Map]]

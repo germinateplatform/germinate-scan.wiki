@@ -4,10 +4,6 @@ The **Settings** activity can be reached from the [[Menu Drawer]] by clicking on
 
 # General settings
 
-## Number of barcodes
-
-The number of barcodes determines how many barcodes Germinate Scan associates with each other, i.e. how many barcodes are stored "per row". If you would like to scan key-value-pairs, then set this setting to a value of `2` (key and value). If for example you want to have a key, a category and a value, then select `3`.
-
 ## Delete barcode token
 
 Scanning the wrong barcode can happen quite easily. Germinate Scan makes deleting wrong barcodes easy. You can define the so called **Delete barcode token** (a barcode). Whenever you scan this barcode, Germinate Scan will delete the barcode you scanned before. It therefore acts as an "undo" feature.
@@ -39,8 +35,17 @@ To switch between the dark and light theme, click on the switch button on the ri
 
 Germinate Scan can read out scanned barcodes. This is done using the Text-To-Speech (TTS) software included on most Android devices. After enabling this feature, Germinate Scan will read out every new barcode you scan. This is particularly useful if you want to verify that you scanned the correct barcode. Not that the language-pack for your locale may need to be downloaded before this feature can be used, so make sure you have an internet connection available.
 
+## Open URLs in browser
+When you enable this setting, Germinate Scan will open barcodes representing URLs in your default browser rather than adding them to your dataset.
+
 ## Export format
 The [[Export format]] activity can be reached by pressing on the **Export format** entry.
 
+## Show Changelog
+If you want to have another look at the changes we've made to previous versions, click on this menu item to get detailed information about the improvements and bugfixes.
+
 ## Show EULA
 When you first use Germinate Scan, you are asked to accept the EULA. If you want to remind yourself of the content of the EULA, click on this setting.
+
+## Share statistics
+Improving an app without knowing how people use it is almost impossible. If this setting is enabled, we collect fully anonymized data via Google Analytics. We can use this information to improve the way Germinate Scan operates and it also helps us to fix bugs that people may encounter. Check our EULA within the app to learn more about what data we may collect.
